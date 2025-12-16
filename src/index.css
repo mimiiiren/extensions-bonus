@@ -1,0 +1,138 @@
+/* default mode for dark theme */
+:root{
+  --font-color:white;
+  --background-color:#091337;
+  --card-background: #1F2535;
+  --button-background: #1F2535;
+}
+[data-theme="light"] {
+  --font-color: #2d2d2d;
+  --background-color: #f8f9fa;
+  --card-background: #f1d4d4;
+  --button-background: #f0f0f0;
+}
+body {
+    background-color: var( --background-color);
+    color: var(--font-color);
+    margin: auto;
+}
+/* bonus at top */
+.color-mode {
+  color: white;
+ display: flex;
+ align-items: center;
+justify-content: space-between;
+  border: none;
+  border-radius: 10px;
+  background-color: #1F2535;
+  margin: 2rem;
+  padding: 0;
+}
+.mode-left {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: -1rem 0;
+}
+.sun-icon {
+  color: white;
+  background-color:#1F2535;
+  border-radius: 5px;
+  border: none;
+  width: 35px;
+  height: 35px;
+  margin: 5px;
+}
+button.sun-icon:hover {
+  background-color: #525868;
+    color: white;
+}
+header {
+/* max-width: 1500px; */
+justify-content: space-between;
+margin: 0 auto;
+padding: 0 20px;
+align-items: center;
+gap: 2rem;
+}
+h1 {
+margin: 0 0 -2rem 0;
+}
+.buttons_group {
+    display: flex;
+    gap: 1rem;
+   margin: 1rem;
+   justify-content: flex-end;
+    flex-wrap: wrap;
+}
+    .buttons_group button {
+        width: 70px;
+    }
+button {
+    border: ridge var(--font-color) 1px;
+    border-radius: 2rem;
+    padding: 10px;
+    width: 100px;
+    background-color: var(--button-background);
+    color: var(--font-color);
+}
+button:hover {
+    cursor: pointer;
+    color: black;
+    background-color: #F25C54;
+    border: none;
+}
+/* apply grid to parent of card component */
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+justify-content: center;
+max-width: 1500px;
+margin: auto;
+}
+.card_header {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    margin-top: 1em;
+}
+.card_footer {
+    display: flex;
+    justify-content: space-between;
+}
+.card_content {
+margin-top: -1em;
+}
+h2 {
+    margin-bottom: -10px;
+}
+.card{ 
+    display: flex;
+    flex-direction: column;
+     border: ridge var(--font-color) 1px;
+     background-color:var( --card-background);
+     border-radius: 1.5rem;
+     width: 350px;
+     height: 200px;
+     gap: 20px;
+     padding: 0 1em;
+    margin: 1em 2em;
+}
+.card p {
+    color: var(--font-color);
+}
+@media (max-width: 700px) {
+    h1 {
+       text-align: center;
+       margin: 2rem auto;
+    }
+    .buttons_group {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem auto;
+    justify-content: center;
+}
+    .buttons_group button {
+        width: 70px;
+    }
+}
+
